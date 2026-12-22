@@ -4,7 +4,7 @@ Open models made from the text of [islam.museum](https://islam.museum), a free, 
 
 | Model | What it does | Size | Right page in top 10 (3,000 test questions) | Files |
 |---|---|---:|---:|---|
-| [islam-museum-static-en](islam-museum-static-en/README.md) | Small English embedding model: finds passages. No neural network. | 80 MB | 66.3% (keyword search BM25: 79.4%; the two together: 79.6%) | [Hugging Face](https://huggingface.co/amado2020/islam-museum-static-en), or this repository's releases |
+| [islam-museum-static-en](islam-museum-static-en/README.md) | Small English embedding model: finds passages. No neural network. | 80 MB | 66.3% (keyword search BM25: 79.4%; the two together: 79.6%) | [Hugging Face](https://huggingface.co/amado2020/islam-museum-static-en), [Zenodo](https://doi.org/10.5281/zenodo.25514855) (DOI 10.5281/zenodo.25514855), or this repository's releases |
 
 Version 1.1.0 (22 December 2026) was rebuilt without text that had been machine-translated by Microsoft Word or Google Translate, or written with Gemini; version 1.0.0 included some. The two versions were tested on different passages, so their scores cannot be compared.
 

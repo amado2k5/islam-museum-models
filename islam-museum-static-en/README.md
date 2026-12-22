@@ -306,12 +306,15 @@ Ahmed Abdel Aal - ORCID [0009-0000-9215-2906](https://orcid.org/0009-0000-9215-2
 
 ## Citation
 
+DOI: [10.5281/zenodo.25514855](https://doi.org/10.5281/zenodo.25514855), the archived copy of version 1.1.0 on Zenodo.
+
 ```bibtex
 @software{islam_museum_static_en_2026,
   author  = {Ahmed Abdel Aal},
   title   = {islam.museum static embedding model (English)},
   version = {1.1.0},
   year    = {2026},
+  doi = {10.5281/zenodo.25514855},
   url     = {https://islam.museum},
   note    = {ORCID: 0009-0000-9215-2906. Weights CC BY-SA 4.0, code MIT}
 }
