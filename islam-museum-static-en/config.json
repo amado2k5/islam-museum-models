@@ -1,0 +1,17 @@
+{
+ "name": "islam-museum-static-en",
+ "model_type": "static-token-embedding",
+ "language": "en",
+ "dim": 384,
+ "vocab_size": 44178,
+ "ngram_buckets": 60000,
+ "ngram_min": 3,
+ "ngram_max": 5,
+ "hash": "fnv1a-32",
+ "max_words": 256,
+ "similarity": "cosine",
+ "dtype": "float16",
+ "training_run": "b4_d384",
+ "corpus_commit": "3e94a6109c5dcf4551e49dbcf367fb07f14a90c0",
+ "seed": 20261221
+}

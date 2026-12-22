@@ -1,0 +1,3 @@
+The code that built the models. It needs the site text (not distributed) and has placeholder folder names (WORK_FOLDER, SITE_SEARCH_CODE, CORPUS_SOURCE). Order: make_tokenizer.mjs, prep.py, split.py, baselines.py, train.py, export.py, final.py, wp.py, train_bert.py, export_gguf.py, examples.py, pages.py. add_theory.py adds the Theory of Islam rows.
+
+Version 1.1.0: usable_text.py marks the passages that may be used (from what each file says of itself); make_clean.py builds the corpus from them; then prep.py, train.py, export.py, final.py, baselines.py, parity_clean.py, examples_static.py and cover_counts.py run on that corpus (IM_VARIANT=_c).
