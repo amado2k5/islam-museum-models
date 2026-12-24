@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this model, please cite it."
+title: "islam-museum-embed-en-0.6b"
+type: software
+license: CC-BY-SA-4.0
+version: "1.0.0"
+date-released: "2026-12-24"
+url: "https://ask.islam.museum/#models"
+authors:
+  - family-names: "Abdel Aal"
+    given-names: "Ahmed"
+    orcid: "https://orcid.org/0009-0000-9215-2906"

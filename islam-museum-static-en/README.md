@@ -35,7 +35,7 @@ Finds passages about Islam, its history, people, places and books in English tex
 
 [islam.museum](https://islam.museum) is an open, free, all-digital museum of Islam: the faith, its history, peoples, places, books, ideas, objects and living culture. Beside it stand the [university](https://university.islam.museum) (courses and lessons), the [school](https://school.islam.museum) (lessons by grade) and [The Theory of Islam](https://theory.islam.museum). All four are free to read, need no account, and link to one another. This model was made from their English text so that anyone can search such text on their own computer.
 
-This is the **small** model of a planned set. It is the lightest, not the most accurate: see the test results.
+This is the **small** model. It is the lightest, not the most accurate: see the test results. The medium model, [islam-museum-embed-en-0.6b](https://huggingface.co/amado2020/islam-museum-embed-en-0.6b), is much heavier and finds the right page more often on most of our tests, and also runs in Ollama.
 
 ## What an embedding model is
 
