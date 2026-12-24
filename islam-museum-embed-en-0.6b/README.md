@@ -463,12 +463,15 @@ Ahmed Abdel Aal - ORCID [0009-0000-9215-2906](https://orcid.org/0009-0000-9215-2
 
 ## Citation
 
+DOI: [10.5281/zenodo.25607311](https://doi.org/10.5281/zenodo.25607311)
+
 ```bibtex
 @software{islam_museum_embed_en_2026,
   author  = {Ahmed Abdel Aal},
   title   = {islam-museum-embed-en-0.6b},
   version = {1.0.0},
   year    = {2026},
+  doi     = {10.5281/zenodo.25607311},
   url     = {https://ask.islam.museum/#models},
   note    = {ORCID: 0009-0000-9215-2906. Fine-tuned from microsoft/harrier-oss-v1-0.6b (MIT). Weights CC BY-SA 4.0, code MIT}
 }
